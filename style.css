@@ -112,39 +112,6 @@
   top: 18px;
   right: 18px;
   z-index: 60;
-  display: inline-flex;
-  align-items: center;
-  gap: 18px;
-}
-
-.paper-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  min-height: 40px;
-  padding: 0 2px;
-  color: var(--fg-muted);
-  font-family: var(--mono);
-  font-size: 12px;
-  line-height: 1;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  text-decoration: none;
-  transition: color 160ms ease, transform 160ms ease;
-}
-.paper-link:hover {
-  color: var(--fg);
-  transform: translateY(-1px);
-}
-.paper-link:focus-visible {
-  outline: 2px solid var(--fg);
-  outline-offset: 4px;
-  border-radius: 6px;
-}
-.paper-icon {
-  width: 17px;
-  height: 17px;
-  display: block;
 }
 
 .theme-toggle {
@@ -185,9 +152,7 @@
 :root[data-theme="dark"]  .theme-sun { display: block; }
 :root[data-theme="dark"]  .theme-moon { display: none; }
 @media (max-width: 640px) {
-  .top-actions { top: 12px; right: 12px; gap: 14px; }
-  .paper-link { min-height: 36px; font-size: 11px; }
-  .paper-icon { width: 16px; height: 16px; }
+  .top-actions { top: 12px; right: 12px; }
   .theme-toggle { width: 36px; height: 36px; }
   .theme-icon { width: 16px; height: 16px; }
 }
@@ -275,6 +240,7 @@ section[id] {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  row-gap: 32px;
   padding-top: 24px;
   margin-bottom: 96px;
 }
@@ -286,15 +252,18 @@ section[id] {
   max-width: 62ch;
 }
 
-.hero-eyebrow {
-  font-family: var(--font-mono);
-  font-size: 11.5px;
-  font-weight: 500;
-  text-transform: uppercase;
-  letter-spacing: 0.16em;
-  color: var(--fg-faint);
-  margin-bottom: 32px;
+.hero-venue {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 22px;
+  color: var(--s1);
+  font: 24px/1 var(--font-display);
+  font-variant-numeric: lining-nums;
+  letter-spacing: .015em;
 }
+
+.hero-venue svg { width: 24px; height: 40px; }
 
 .wordmark {
   font-family: var(--font-display);
@@ -312,7 +281,7 @@ section[id] {
   font-size: 22px;
   line-height: 1.35;
   color: var(--fg-muted);
-  margin: 0 0 32px;
+  margin: 0 0 28px;
   max-width: 40ch;
 }
 
@@ -324,6 +293,35 @@ section[id] {
   max-width: 54ch;
 }
 .hero-pitch em { font-style: italic; color: var(--fg); }
+
+.hero-links {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  margin-top: 28px;
+}
+
+.hero-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  color: var(--fg);
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.hero-links a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.hero-links .paper-link {
+  padding: 0 18px;
+  border-radius: 5px;
+  background: var(--s1);
+  color: var(--bg);
+}
+
+.paper-icon { width: 18px; height: 18px; }
+
 
 .hero-meta {
   display: flex;
@@ -501,6 +499,7 @@ section[id] {
    Each row is its own grid using the same column template, so columns
    line up across rows without needing CSS subgrid. */
 .chart-heatmap {
+  overflow-x: auto;
   display: flex;
   flex-direction: column;
   gap: 4px;
@@ -1248,11 +1247,13 @@ table.leaderboard {
   .citation-section { margin-top: 44px; }
   .citation-bibtex { padding: 14px 16px; font-size: 11.5px; }
   .hero { min-height: 0; margin-bottom: 56px; }
-  .hero-eyebrow { margin-bottom: 20px; }
   .wordmark { font-size: 56px; margin-bottom: 12px; }
+  .hero .wordmark { font-size: min(56px, 13.5vw); }
   .tagline { font-size: 18px; margin-bottom: 20px; }
+  .hero-venue { font-size: 20px; margin-bottom: 18px; }
+  .hero-venue svg { width: 19px; height: 32px; }
   .hero-pitch { font-size: 15.5px; }
-  .hero-meta { gap: 16px 28px; margin-top: 48px; }
+  .hero-meta { gap: 16px 28px; margin-top: 16px; }
   .container { padding: 32px 20px 48px; }
 }
 

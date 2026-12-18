@@ -20,22 +20,10 @@
       }
     })();
   </script>
-  <link rel="stylesheet" href="style.css?v=20260515-arxiv-cite" />
+  <link rel="stylesheet" href="style.css?v=iclr-2027-3" />
 </head>
 <body>
   <div class="top-actions" aria-label="Site actions">
-    <a class="paper-link" href="https://arxiv.org/pdf/2605.13909" target="_blank" rel="noopener"
-       aria-label="Open TERMS-Bench paper">
-      <svg class="paper-icon" viewBox="0 0 24 24" aria-hidden="true">
-        <path d="M7 3.5h7.4L19 8.1v12.4H7z" fill="none" stroke="currentColor"
-              stroke-width="1.6" stroke-linejoin="round"></path>
-        <path d="M14 3.5V8h5" fill="none" stroke="currentColor"
-              stroke-width="1.6" stroke-linejoin="round"></path>
-        <path d="M10 12h6M10 15h6M10 18h4" fill="none" stroke="currentColor"
-              stroke-width="1.6" stroke-linecap="round"></path>
-      </svg>
-      <span>Paper</span>
-    </a>
     <button class="theme-toggle" id="theme-toggle" type="button"
             aria-label="Toggle color theme" title="Toggle light / dark">
       <svg class="theme-icon theme-sun" viewBox="0 0 24 24" aria-hidden="true">
@@ -61,7 +49,23 @@
     <!-- =============================================================== Hero -->
     <header class="hero">
       <div class="hero-top">
-        <div class="hero-eyebrow">Eval · Bilateral price negotiation</div>
+        <div class="hero-venue">
+          <svg viewBox="0 0 26 44" aria-hidden="true" fill="currentColor">
+            <g id="laurel">
+              <path d="M25 42C10 37 4 22 10 8" fill="none" stroke="currentColor"/>
+              <path d="M10 9Q9 4 16 0Q15 6 10 9
+                       M8 16Q3 12 6 5Q10 9 8 16Q9 10 16 8Q14 14 8 16
+                       M8 23Q2 21 0 13Q7 16 8 23Q8 17 15 14Q14 20 8 23
+                       M11 30Q3 29 0 22Q8 23 11 30Q9 24 15 20Q16 27 11 30
+                       M16 36Q8 37 3 31Q10 30 16 36Q12 31 17 26Q20 32 16 36
+                       M23 41Q16 45 9 39Q17 37 23 41Q18 37 21 32Q26 36 23 41"/>
+            </g>
+          </svg>
+          ICLR 2027
+          <svg viewBox="0 0 26 44" aria-hidden="true" fill="currentColor">
+            <use href="#laurel" transform="translate(26 0) scale(-1 1)"/>
+          </svg>
+        </div>
         <h1 class="wordmark">TERMS-Bench</h1>
         <p class="tagline">A diagnostic benchmark for LLM negotiation agents.</p>
         <p class="hero-pitch">
@@ -71,6 +75,21 @@
           logged actions and reported along four orthogonal diagnostic
           axes&nbsp;— no human or LLM judge, no composite score.
         </p>
+        <div class="hero-links">
+          <a class="paper-link" href="https://arxiv.org/pdf/2605.13909" target="_blank" rel="noopener"
+             aria-label="Read the TERMS-Bench paper (PDF)">
+            <svg class="paper-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M7 3.5h7.4L19 8.1v12.4H7z" fill="none" stroke="currentColor"
+                    stroke-width="1.6" stroke-linejoin="round"></path>
+              <path d="M14 3.5V8h5" fill="none" stroke="currentColor"
+                    stroke-width="1.6" stroke-linejoin="round"></path>
+              <path d="M10 12h6M10 15h6M10 18h4" fill="none" stroke="currentColor"
+                    stroke-width="1.6" stroke-linecap="round"></path>
+            </svg>
+            <span>Read paper</span>
+          </a>
+          <a href="#cite">Cite <span aria-hidden="true">↓</span></a>
+        </div>
       </div>
       <div class="hero-meta">
         <span class="meta-item"><span class="meta-label">Run</span><span class="meta-value" id="meta-run">—</span></span>
@@ -624,6 +643,7 @@
           <a href="https://ericavanee.github.io/">Erica Zhang</a>, Fangzhao Zhang,
           Aneesh Pappu, Batu El, Jose Blanchet, Susan Athey, Jiashuo Liu, and James Zou.
           <cite>TERMS-Bench: Diagnosing LLM Negotiation Agents Beyond Deal Rate</cite>.
+          ICLR 2027.
           <a href="https://arxiv.org/abs/2605.13909" target="_blank" rel="noopener">arXiv:2605.13909</a>.
         </p>
       </header>
